@@ -11,10 +11,16 @@ h1, h2, h3, h4, p{
 
 
 #bff{
+    background-image: url(img/baby.jpg);
+    background-size: cover;
     height: 150px;
     width: 150px;
     border-radius: 100%;
     border: 6px solid #efb0c9;
+}
+
+#bff:hover{
+    background-image: url("img/bunny.png");
 }
 
 #bday-age{
