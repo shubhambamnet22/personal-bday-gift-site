@@ -1,0 +1,83 @@
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    background: linear-gradient(#a2d2ff,#efb0c9 ) ;
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, p{
+    text-shadow: 0px 0px 1px black;
+}
+
+
+#bff{
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    border: 6px solid #efb0c9;
+}
+
+#bday-age{
+    background:#efb0c9 ;
+    padding: 4px 10px;
+    border-radius: 5px;
+    margin: 15px 0px 10px 0px;
+}
+/* for margin top, right, bottom, left*/
+/* for padding top-bottom, left-right*/
+#bday-date{
+    margin: 0;
+    background:#efb0c9 ;
+    padding: 4px 10px;
+    border-radius: 5px;
+}
+
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* gift section*/
+
+.gift-section{
+    margin-top: 50px;
+}
+
+.gift-img{
+    background-image: url(img/gift\ wrapper.png);
+    background-size:400px ;
+    height: 400px;
+    width: 400px; 
+    border: 5px solid  #ffffff;
+    border-radius: 5px;
+    margin: 0 auto; /* for centering left and right */
+}
+
+
+#gift-img-1:hover{
+    background-image: url("img/dustin-henderson.gif");
+    height: 390px;
+}  
+
+#gift-img-2:hover{
+    background-image: url("img/kabali.gif");
+    height: 340px;
+}  
+
+#gift-img-3:hover{
+    background-image: url("img/sivaji\ the\ boss.gif");
+
+}
+
+#gift-img-4{
+    height: 350px;
+}
+
+#gift-img-4:hover{
+    background-image: url("img/happu.gif");
+    height: 200px;
+}
+#footer-line{
+    margin-top: 50px;
+}
